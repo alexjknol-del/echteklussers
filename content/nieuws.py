@@ -2,6 +2,37 @@
 """Nieuwsartikelen echteklussers.nl."""
 
 ARTIKELEN = [
+    ('kozijnenbedrijf-kiezen-offerte-kunststof-kozijnen', '2026-11-16', 'Mon, 16 Nov 2026 09:00:00 +0100',
+     'Een kozijnenbedrijf kiezen: zo worden offertes voor kunststof kozijnen vergeleken',
+     'Offertes voor kunststof kozijnen verschillen sterk in wat erin staat. Waar een huiseigenaar op let bij het kiezen van een kozijnenbedrijf.',
+     "Twee offertes voor dezelfde kozijnen kunnen duizenden euro's uit elkaar liggen. Meestal zit het verschil niet in de prijs per raam, maar in wat er wel en niet is meegenomen.",
+     """
+Nieuwe kunststof kozijnen gaan dertig tot veertig jaar mee. Een keuze voor zo'n lange periode verdient meer aandacht dan alleen de onderste regel van de offerte. Toch is dat precies waar veel huiseigenaren op vergelijken. Twee offertes voor dezelfde woning kunnen flink uit elkaar liggen, en het verschil zit zelden in de prijs per raam. Het zit in wat er wel en niet is meegenomen.
+
+## Wat er in een volledige offerte hoort
+
+Een goede offerte noemt per kozijn de maat, het profiel, het type glas en de draairichting van ramen en deuren. Daarnaast hoort erin te staan wie de oude kozijnen uitbreekt en afvoert, hoe de aansluiting op het metselwerk wordt afgewerkt en of de binnenzijde wordt afgetimmerd en gekit. Ontbreekt een van die posten, dan komt die later alsnog als meerwerk op de rekening.
+
+Let ook op het glas. HR++ is de ondergrens, triple glas isoleert beter maar is zwaarder en duurder. Een offerte die alleen dubbel glas noemt, zegt te weinig. De U-waarde van het glas en van het hele kozijn hoort er gewoon in te staan.
+
+## Het profiel en de keurmerken
+
+Kunststof kozijnen worden opgebouwd uit profielen van een systeemleverancier. Het merk van het profiel, het aantal kamers en de bouwdiepte bepalen samen de isolatie en de stevigheid. Een kozijnenbedrijf dat dit zonder aarzelen kan uitleggen, weet waar het over gaat. Keurmerken zoals het KOMO-attest laten zien dat de kozijnen volgens vaste eisen worden gemaakt en geplaatst.
+
+## Ervaring in de regio
+
+Een bedrijf dat al lang in dezelfde regio werkt, kent de woningen daar. In Zeeland gaat het vaak om jaren-zestig- en jaren-zeventigwoningen met houten kozijnen die aan vervanging toe zijn, en om woningen dicht bij zee waar wind en zout meer van een kozijn vragen. Scheren Kunststof Kozijnen levert en plaatst sinds 1990 kunststof kozijnen in Zeeland; op [Scheren Kunststof Kozijnen](https://www.scherenkunststofkozijnen.nl/ "dofollow") is te zien welke kozijnen, deuren en kleuren er mogelijk zijn. Ook voor woningen in en rond Goes is er een eigen overzicht op [scherenkunststofkozijnen.nl](https://www.scherenkunststofkozijnen.nl/kunststof-kozijnen-goes/ "dofollow").
+
+## Inmeten, levertijd en garantie
+
+Een betrouwbare offerte volgt op een inmeting bij de woning zelf, niet op maten die de bewoner telefonisch doorgeeft. Vraag daarbij naar de levertijd: kunststof kozijnen worden op maat gemaakt en dat kost meestal enkele weken. Vraag ook hoeveel dagen de montage duurt en of het huis tussendoor wind- en waterdicht blijft.
+
+Garantie verdient een aparte vraag. Er is garantie op het profiel, op het glas en op het hang- en sluitwerk, en die termijnen verschillen. Een offerte die alleen het woord garantie noemt zonder termijn, is niet volledig.
+
+## Vergelijken op gelijke voet
+
+Leg de offertes naast elkaar op dezelfde punten: profiel, glas, uitbreken en afvoeren, afwerking binnen en buiten, levertijd en garantie. Pas dan wordt duidelijk welke offerte echt de laagste is. Het verschil tussen de goedkoopste en de duurste offerte is na die vergelijking vaak een stuk kleiner dan het in eerste instantie leek.
+"""),
     ('is-de-vakman-verzekerd', "2026-09-23", "Wed, 23 Sep 2026 09:00:00 +0200",
      'Is de vakman verzekerd? Aansprakelijkheid en CAR nagaan voor de klus',
      'Wat een opdrachtgever voor de klus over de verzekering van een vakman kan navragen, en welke schade de aansprakelijkheids- en CAR-verzekering dekken.',
