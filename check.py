@@ -9,6 +9,7 @@ DIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dist')
 
 EIGEN_HOST = 'echteklussers.nl'
 TOEGESTANE_HOSTS = {
+    'www.scherenkunststofkozijnen.nl',
     'www.eigenhuis.nl',
     'www.milieucentraal.nl',
     'snelvoorelkaar.nl',
@@ -21,6 +22,8 @@ TOEGESTANE_HOSTS = {
     'www.lijmenwinkel.nl',
 }
 TOEGESTANE_ANKERS = {
+    'Scheren Kunststof Kozijnen',
+    'scherenkunststofkozijnen.nl',
     'Vereniging Eigen Huis',
     'Milieu Centraal',
     'Snelvoorelkaar',
@@ -40,7 +43,7 @@ TOEGESTANE_ANKERS = {
     'pp lijm',
     'www.lijmenwinkel.nl',
 }
-DOFOLLOW_HOSTS = {'www.milieucentraal.nl', 'www.eigenhuis.nl', 'snelvoorelkaar.nl', 'www.hashop.nl', 'koelklima.nl', 'www.lijmenwinkel.nl', 'www.boorkopen.nl', 'www.mesaproducts.nl', 'stroommannen.nl'}
+DOFOLLOW_HOSTS = {'www.scherenkunststofkozijnen.nl', 'www.milieucentraal.nl', 'www.eigenhuis.nl', 'snelvoorelkaar.nl', 'www.hashop.nl', 'koelklima.nl', 'www.lijmenwinkel.nl', 'www.boorkopen.nl', 'www.mesaproducts.nl', 'stroommannen.nl'}
 AANSPREEK = ['je', 'jij', 'jou', 'jouw', 'jullie', 'uw', 'we', 'wij', 'ons', 'onze']
 DUMMY = ['lorem ipsum', 'placeholder', 'tekst volgt', 'nog invullen', 'todo', 'xxx',
          'voorbeeldtekst', 'vul hier', 'dummy']
