@@ -2,6 +2,81 @@
 """Nieuwsartikelen echteklussers.nl."""
 
 ARTIKELEN = [
+    ('velux-rolluik-zolder-zomer-winter', '2026-12-10', 'Thu, 10 Dec 2026 09:00:00 +0100',
+     'Een VELUX rolluik: comfortabel slapen in de zomer én winter',
+     'Een VELUX rolluik houdt warmte buiten in de zomer, beperkt warmteverlies in de winter en verduistert de slaapkamer op zolder.',
+     'Wie op zolder slaapt, kent het waarschijnlijk wel. Tijdens warme zomerdagen loopt de temperatuur snel op, terwijl het in de winter juist onaangenaam koud kan aanvoelen. Daarnaast kan vroeg ochtendlicht ervoor zorgen dat je eerder wakker wordt dan je zou willen.',
+     """
+Met een VELUX rolluik kun je het wooncomfort onder een schuin dak gedurende het hele jaar verbeteren.
+
+## Waarom buitenzonwering beter helpt tegen warmte
+
+Zodra zonlicht door het glas van een dakraam naar binnen komt, warmen de vloer, meubels en wanden op. Deze warmte blijft vervolgens gedeeltelijk in de kamer hangen.
+
+Een rolluik aan de buitenzijde onderschept een groot gedeelte van de zonnestraling voordat deze het glas bereikt. Hierdoor wordt de opwarming van de kamer beperkt.
+
+Een verduisterend rolgordijn aan de binnenzijde is uitstekend geschikt om licht tegen te houden, maar buitenzonwering is doorgaans effectiever wanneer warmtewering het belangrijkste doel is.
+
+## Ook in de winter profiteer je van een rolluik
+
+Een rolluik wordt vaak aangeschaft vanwege de zomerhitte. Toch kan het ook in de koudere maanden bijdragen aan een aangenamer binnenklimaat.
+
+Een gesloten rolluik vormt een extra barrière tussen het dakraam en de buitenlucht. Hierdoor kan het warmteverlies via het raam worden beperkt.
+
+Op zonnige winterdagen kun je het rolluik juist openen om te profiteren van natuurlijk daglicht en zonnewarmte. Zodra het buiten donker en kouder wordt, sluit je het weer.
+
+## Een donkere slaapkamer voor een betere nachtrust
+
+Tijdens de zomermaanden komt de zon vroeg op. Zeker in slaapkamers met dakramen kan dit betekenen dat de kamer al vroeg volledig verlicht is.
+
+Een gesloten VELUX rolluik zorgt voor een sterke verduistering. Dat is niet alleen prettig voor volwassenen, maar ook voor kinderen die overdag slapen of mensen die onregelmatige diensten werken.
+
+Daarnaast kunnen rolluiken het geluid van regen op het dakraam helpen verminderen.
+
+## Elektrisch rolluik of rolluik op zonne-energie?
+
+Bij het kiezen van een rolluik is de bediening een belangrijk aandachtspunt.
+
+### VELUX rolluik op zonne-energie
+
+Een solar rolluik beschikt over een zonnecel en een accu. Hierdoor is er geen aparte aansluiting op het elektriciteitsnet nodig. Dat maakt deze uitvoering interessant voor bestaande woningen waarin je liever geen extra bedrading aanlegt.
+
+### Elektrisch VELUX rolluik
+
+Een elektrisch rolluik op netstroom is een interessante optie wanneer er al een geschikte elektrische aansluiting aanwezig is.
+
+Welke uitvoering het beste past, hangt af van het type dakraam en de bestaande installatie.
+
+Bekijk het assortiment [VELUX rolluiken](https://dakraamplaza.nl/velux-rolluik/ "dofollow") bij Dakraamplaza en vergelijk de verschillende mogelijkheden.
+
+## Zo haal je meer uit jouw rolluik
+
+De manier waarop je een rolluik gebruikt, heeft invloed op het resultaat. Tijdens warme dagen is het verstandig om het rolluik te sluiten voordat de zon de kamer sterk opwarmt.
+
+In de avond, wanneer de buitentemperatuur daalt, kun je ventileren om de opgebouwde warmte af te voeren.
+
+In de winter kun je juist gebruikmaken van het beschikbare zonlicht en het rolluik sluiten zodra de temperatuur buiten daalt.
+
+## Veelgestelde vragen over VELUX rolluiken
+
+### Kan een VELUX rolluik op een bestaand dakraam?
+
+Voor veel bestaande VELUX dakramen is een passend rolluik verkrijgbaar. Controleer altijd de typecode, maatcode en generatie van het dakraam.
+
+### Werkt een solar rolluik ook wanneer het bewolkt is?
+
+Een solar rolluik slaat energie op in een accu. Het kan daardoor ook functioneren wanneer de zon niet rechtstreeks op de zonnecel schijnt, mits de accu voldoende is opgeladen.
+
+### Kan ik een rolluik combineren met een rolgordijn?
+
+Bij veel dakramen is dit mogelijk. Het rolluik bevindt zich aan de buitenzijde, terwijl het rolgordijn aan de binnenzijde wordt geplaatst.
+
+## Geniet het hele jaar van jouw slaapkamer
+
+Met een passend rolluik maak je van jouw zolder een ruimte waarin het ook tijdens warme zomerdagen en koude winternachten prettig verblijven is.
+
+Bij Dakraamplaza vind je originele VELUX rolluiken voor verschillende typen dakramen. Ook wanneer je advies nodig hebt over de juiste uitvoering of montage helpen we je graag verder.
+"""),
     ('kozijnenbedrijf-kiezen-offerte-kunststof-kozijnen', '2026-11-16', 'Mon, 16 Nov 2026 09:00:00 +0100',
      'Een kozijnenbedrijf kiezen: zo worden offertes voor kunststof kozijnen vergeleken',
      'Offertes voor kunststof kozijnen verschillen sterk in wat erin staat. Waar een huiseigenaar op let bij het kiezen van een kozijnenbedrijf.',
