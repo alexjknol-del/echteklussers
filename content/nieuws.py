@@ -2,6 +2,38 @@
 """Nieuwsartikelen echteklussers.nl."""
 
 ARTIKELEN = [
+    ('stroomdraden-afdoppen-bij-een-verbouwing-zo-werk-je-veilig', '2026-12-21', 'Mon, 21 Dec 2026 09:00:00 +0100',
+     'Stroomdraden afdoppen bij een verbouwing: zo werk je veilig',
+     'De oude lamp is van het plafond, de wand gaat eruit en uit de muur steken drie draden. Voordat je verder sloopt, moeten die veilig worden afgesloten.',
+     'De oude lamp is van het plafond, de wand gaat eruit en uit de muur steken drie draden. Voordat je verder sloopt, moeten die veilig worden afgesloten. Dat is geen moeilijk werk, als je de stappen in de goede volgorde zet.',
+     """
+
+## Eerst de stroom eraf
+
+Wie gaat [elektra afdoppen](https://eendraadschema.eu/afdoppen-elektra-veilig-stroomdraden-afsluiten-in-een-paar-stappen/ "dofollow"), begint in de meterkast. Zet de groep uit waarop het punt is aangesloten. Weet je niet welke groep dat is, zet dan de hoofdschakelaar om. Controleer daarna met een spanningzoeker of er echt geen spanning meer op de draden staat. Een lamp die uit is, zegt niets: de schakelaar kan in de nul zitten in plaats van in de fase.
+
+Hang een briefje op de meterkast, zodat niemand de groep weer aanzet terwijl jij aan het werk bent.
+
+## Welke draden zie je?
+
+In nieuwere installaties is bruin de fase, blauw de nul en geel-groen de aarde. In oudere huizen kom je ook andere kleuren tegen, zoals rood, grijs of zwart. Twijfel je, behandel dan elke draad alsof er spanning op kan staan, ook als je meter iets anders zegt. Kom je twee draden van dezelfde kleur tegen, bijvoorbeeld bij een wisselschakeling, label ze dan voordat je ze losmaakt. Een stukje schilderstape met een nummer is genoeg.
+
+## Afdoppen met lasklemmen
+
+Isolatietape om losse draden is geen afdopping. Tape droogt uit en laat los. Gebruik lasklemmen of lasdoppen, één per draad. Strip het uiteinde van de draad zo ver als de klem aangeeft, steek de draad er helemaal in en trek even om te controleren of hij vastzit. Lasklemmen bestaan in versies voor massieve en voor soepele draad. Kijk op de verpakking welk type draad en welke doorsnede ze aankunnen, want een klem die niet past, houdt de draad niet goed vast.
+
+Werk je met een lasdop, draai die dan stevig aan tot er geen koper meer zichtbaar is. Stop de afgedopte draden in een inbouwdoos met deksel, of in een opbouwdoos als de wand open blijft.
+
+## Laat zien wat er zit
+
+Een afgedopt punt dat achter een nieuwe wand verdwijnt, is over vijf jaar een raadsel. Zet op de doos wat erin zit, en maak een foto met een rolmaat erbij, zodat je later weet waar je moet zoeken. Noteer in de meterkast welke groep bij dat punt hoort.
+
+Verandert er meer aan je installatie, zoals een nieuwe groep of extra wandcontactdozen, pas dan ook het [eendraadschema](https://eendraadschema.eu/ "dofollow") van de woning aan. Een installateur of keurmeester wil weten wat er waar zit, en jij straks ook.
+
+## Wanneer je beter een installateur belt
+
+Zitten er draden zonder isolatie in de muur, ruik je een schroeilucht of zie je zwarte plekken op het koper? Stop dan en laat een erkende installateur kijken. Dat geldt ook als de meterkast nog met smeltzekeringen werkt of als er geen aardlekschakelaar in zit. Afdoppen kun je zelf, een verouderde installatie oplappen niet. Een keuring na een grote verbouwing kost meestal minder dan je denkt, en daarna weet je zeker dat alles veilig is.
+"""),
     ('velux-rolluik-zolder-zomer-winter', '2026-12-10', 'Thu, 10 Dec 2026 09:00:00 +0100',
      'Een VELUX rolluik: comfortabel slapen in de zomer én winter',
      'Een VELUX rolluik houdt warmte buiten in de zomer, beperkt warmteverlies in de winter en verduistert de slaapkamer op zolder.',
