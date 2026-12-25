@@ -2,6 +2,55 @@
 """Nieuwsartikelen echteklussers.nl."""
 
 ARTIKELEN = [
+    ('wat-een-elektricien-nakijkt-in-de-meterkast', '2026-12-25', 'Fri, 25 Dec 2026 09:00:00 +0100',
+     'Wat een elektricien nakijkt bij een controle van de meterkast',
+     'Hoe verloopt een controle van de meterkast? Wat de elektricien bekijkt, meet en test, hoe lang het duurt en wat er in het rapport hoort.',
+     'Hoe verloopt een controle van de meterkast? Wat de elektricien bekijkt, meet en test, hoe lang het duurt en wat er in het rapport hoort.',
+     """
+Een controle van de meterkast duurt meestal een tot twee uur en bestaat uit kijken, meten en testen. Wie weet wat er op het lijstje staat, kan de uitkomst beter beoordelen en een offerte voor herstel beter vergelijken.
+
+## Eerst kijken
+
+De elektricien begint met de kap van de kast eraf. Zitten de draden vast, zijn er verkleurde klemmen, klopt de dikte van de draad bij de waarde van de automaat? Een leiding van 1,5 vierkante millimeter achter een automaat van 20 ampère is een fout die vaker voorkomt dan gedacht. Ook de ruimte telt mee: is de kast droog, vrij van spullen en goed bereikbaar?
+
+Daarna volgt de indeling. Achter een aardlekschakelaar horen niet meer dan vier groepen. Zijn het er meer, dan zit bij één storing het halve huis zonder stroom.
+
+## Dan meten
+
+Met een installatietester controleert de vakman onder meer:
+
+| Meting | Wat die laat zien |
+| --- | --- |
+| Isolatieweerstand | Of er stroom weglekt tussen de draden |
+| Aardverspreidingsweerstand | Of de aarding goed genoeg is |
+| Aanspreektijd aardlek | Of de schakelaar snel genoeg uitvalt |
+| Doorgaande aarde | Of stopcontacten echt geaard zijn |
+
+De testknop op een aardlekschakelaar zegt alleen dat het mechaniek werkt. Of hij op tijd en bij de juiste stroom reageert, blijkt pas uit de meting.
+
+## De aarding
+
+Bij oudere woningen is de aarding vaak de zwakke plek. Vroeger liep die via de waterleiding. Zijn de leidingen in de straat door kunststof vervangen, dan is die aarding ongemerkt verdwenen. De oplossing is een eigen aardpen. Wat daar bij komt kijken, staat op [vonkstraelektra.nl](https://vonkstraelektra.nl/aardpen-slaan/ "dofollow").
+
+## Wat er in het rapport hoort
+
+Een mondeling "ziet er goed uit" is te mager. Vraag om een kort verslag met de gemeten waarden, foto's van gebreken en een verdeling in drie groepen: direct herstellen, binnen een jaar herstellen en ter informatie. Een bijgewerkt groepenschema hoort er ook bij.
+
+Dat verslag is handig bij de verkoop van een huis en bij vragen van de verzekeraar. Ook wordt het mogelijk om een tweede partij een prijs te laten geven voor hetzelfde werk.
+
+## Herstellen of vervangen
+
+Losse gebreken, zoals een te zware automaat of een versleten aardlekschakelaar, zijn meestal dezelfde dag te verhelpen. Een advies om de hele kast te vervangen verdient uitleg. Goede redenen zijn smeltstoppen, ontbrekende aardlekbeveiliging of een kast die vol zit. [Vonkstra Elektra](https://vonkstraelektra.nl/groepenkast-vervangen/ "dofollow") beschrijft in welke situatie uitbreiden volstaat.
+
+## Vragen aan de telefoon
+
+1. Wordt er gemeten of alleen gekeken?
+2. Zit een schriftelijk verslag bij de prijs in?
+3. Welke kosten komen erbij als er direct iets hersteld moet worden?
+4. Hoe lang is de stroom eraf?
+
+Reken op een halfuur tot een uur zonder stroom. Zet de computer uit en laat de vriezer dicht, dan heeft niemand er last van.
+"""),
     ('stroomdraden-afdoppen-bij-een-verbouwing-zo-werk-je-veilig', '2026-12-21', 'Mon, 21 Dec 2026 09:00:00 +0100',
      'Stroomdraden afdoppen bij een verbouwing: zo werk je veilig',
      'De oude lamp is van het plafond, de wand gaat eruit en uit de muur steken drie draden. Voordat je verder sloopt, moeten die veilig worden afgesloten.',
