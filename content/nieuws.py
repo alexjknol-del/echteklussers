@@ -2,6 +2,55 @@
 """Nieuwsartikelen echteklussers.nl."""
 
 ARTIKELEN = [
+    ('klusjesman-of-vakspecialist', '2026-12-26', 'Sat, 26 Dec 2026 09:00:00 +0100',
+     'Klusjesman of vakspecialist: wie past bij welke klus',
+     'Voor welke klus volstaat een klusjesman en wanneer is een elektricien, loodgieter of timmerman nodig? Met voorbeelden en vragen vooraf.',
+     'Voor welke klus volstaat een klusjesman en wanneer is een elektricien, loodgieter of timmerman nodig? Met voorbeelden en vragen vooraf.',
+     """
+Een klusjesman kan veel, maar niet alles. Wie de verkeerde vakman belt, betaalt een bezoek waar niets uit komt of een specialist voor werk dat ook met een algemeen uurtarief kan. De grens is vaak goed te trekken aan de hand van drie vragen.
+
+## Drie vragen vooraf
+
+- Is er een keuring, certificaat of garantie-eis aan het werk verbonden?
+- Ontstaat er schade als het misgaat, zoals lekkage of kortsluiting?
+- Duurt het langer dan een dag?
+
+Drie keer nee betekent dat een klusjesman volstaat. Bij een of meer keer ja is het verstandig om naar een specialist te kijken.
+
+## Wie doet wat
+
+| Klus | Klusjesman | Specialist |
+| --- | --- | --- |
+| Lamp of schakelaar vervangen | Ja | Alleen bij twijfel over de bedrading |
+| Extra groep in de meterkast | Nee | Elektricien |
+| Kraan of sifon vervangen | Ja | Loodgieter bij oude leidingen |
+| Leiding verleggen | Nee | Loodgieter |
+| Deur afhangen | Ja | Timmerman bij een nieuw kozijn |
+| Muur opnieuw stucen | Nee | Stukadoor |
+| Cv-ketel | Nee | Gecertificeerd installateur |
+
+Voor werk aan gasverbrandingstoestellen, zoals een cv-ketel, geldt een wettelijke certificering. Een klusjesman mag daar niet aan werken, ook niet als het om een kleine reparatie gaat.
+
+## Het verschil in tarief
+
+Een specialist rekent per uur meer dan een klusjesman, en vaak ook voorrijkosten. Dat hoeft niet duurder uit te pakken. Een loodgieter die een lekkage in twintig minuten vindt, kost minder dan een klusjesman die er een ochtend naar zoekt. Andersom is het zonde om een elektricien te laten komen voor drie lampen en een rookmelder.
+
+Wat er in een uurtarief zit, verschilt per bedrijf. [Kleine-Klussen.nl, een klusbedrijf uit Groningen, beschrijft het uurtarief van een klusjesman](https://www.kleine-klussen.nl/uurtarief-klusjesman/ "dofollow") en welke kosten daar los van staan. Vergelijk altijd inclusief btw, voorrijkosten en materiaal.
+
+## Een lijst met gemengd werk
+
+In de praktijk bestaat een lijst uit van alles wat. Een deel is voor de klusjesman, een klein deel voor de elektricien. Plan in dat geval de specialist eerst. Als er een leiding bij moet, komt er boorwerk en stof bij kijken, en dan kan de klusjesman daarna de afwerking doen.
+
+Sommige bedrijven hebben beide in huis. Dan volstaat een afspraak, en is er een aanspreekpunt als er iets niet goed zit. Vraag wel wie het werk uitvoert en of die persoon ervaring heeft met dat specifieke onderdeel.
+
+## Rode vlaggen
+
+Een klusjesman die zonder te kijken zegt dat een nieuwe groep geen probleem is, neemt een risico met de verzekering van de bewoner. Ook een vaste prijs voor een lekkage waarvan de oorzaak nog onbekend is, klopt zelden. Een goede vakman zegt wanneer iets buiten zijn werk valt en noemt wie het wel kan.
+
+## Kort samengevat
+
+Voor monteren, ophangen, stellen, kitten en klein herstel is een klusjesman de logische keuze. Zodra het om vaste leidingen, de meterkast, gas of de constructie van het huis gaat, hoort er een specialist bij.
+"""),
     ('wat-een-elektricien-nakijkt-in-de-meterkast', '2026-12-25', 'Fri, 25 Dec 2026 09:00:00 +0100',
      'Wat een elektricien nakijkt bij een controle van de meterkast',
      'Hoe verloopt een controle van de meterkast? Wat de elektricien bekijkt, meet en test, hoe lang het duurt en wat er in het rapport hoort.',
