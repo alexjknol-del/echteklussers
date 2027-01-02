@@ -2,6 +2,50 @@
 """Nieuwsartikelen echteklussers.nl."""
 
 ARTIKELEN = [
+    ('offerte-van-een-dakdekker-beoordelen', '2027-01-02', 'Sat, 02 Jan 2027 10:00:00 +0100',
+     'De offerte van een dakdekker beoordelen: waar op te letten',
+     'Wat er in een goede dakdekkersofferte staat, welke signalen om voorzichtigheid vragen en hoe drie offertes eerlijk te vergelijken zijn.',
+     'Wat er in een goede dakdekkersofferte staat, welke signalen om voorzichtigheid vragen en hoe drie offertes eerlijk te vergelijken zijn.',
+     """
+Een dakdekker is een vakman die de meeste huiseigenaren hooguit een paar keer in hun leven nodig hebben. Ervaring met het kiezen is er dus niet, en het werk is achteraf niet te controleren zonder zelf het dak op te gaan. Juist daarom is de offerte het moment om te beoordelen met wie men te maken heeft.
+
+## Wat er in een goede offerte staat
+
+- een beschrijving van wat er is aangetroffen, met foto's;
+- het werk per onderdeel, niet als een enkel totaalbedrag;
+- de materialen bij naam: type dakbedekking, aantal lagen, dikte van de isolatie;
+- wat er gebeurt met het oude materiaal en wie het afvoert;
+- de garantie op het werk en op het materiaal, met de looptijd;
+- de geldigheid van de offerte en de betalingsvoorwaarden.
+
+Een offerte van drie regels met een rond bedrag is geen offerte maar een schatting. Meerwerk achteraf is dan niet te toetsen.
+
+## Eerst kijken, dan rekenen
+
+Een dakdekker die een prijs noemt zonder het dak gezien te hebben, gokt. Een serieus bedrijf komt langs, gaat het dak op en legt vast wat er speelt. [Den Dekker Dakbedekking](https://www.dendekker-dakbedekking.nl/dakinspectie/ "dofollow") doet die inspectie kosteloos en levert foto en video van elk gebrek, zodat ook vanaf de grond te zien is waarop de offerte is gebaseerd.
+
+## Signalen om voorzichtig te zijn
+
+| Signaal | Waarom het telt |
+| --- | --- |
+| Aanbellen zonder afspraak | Betrouwbare bedrijven werken op aanvraag |
+| Vandaag tekenen voor korting | Een offerte hoort enkele weken geldig te zijn |
+| Contant vooruit betalen | Gebruikelijk is betaling na oplevering of in termijnen |
+| Geen adres of KvK-nummer | Zonder vestiging is er niemand aan te spreken |
+| Gebrek dat niet te laten zien is | Wat niet op foto staat, hoeft niet hersteld |
+
+## Garantie die iets waard is
+
+Garantie is alleen iets waard als het bedrijf over tien jaar nog bestaat. Een vestigingsadres, een inschrijving die al jaren loopt en beoordelingen over een langere periode zeggen meer dan een logo op een bus. Vraag ook wat de garantie dekt: alleen het materiaal, of ook het arbeidsloon bij herstel.
+
+## Drie offertes, een vergelijking
+
+Bij werk van enige omvang zijn drie offertes gebruikelijk. Vergelijk ze op wat er wordt gedaan, niet alleen op het bedrag. Een offerte die een laag dakbedekking minder rekent of de isolatie weglaat, is niet goedkoper maar kleiner. Leg de drie naast elkaar per onderdeel en vraag door waar ze verschillen.
+
+## Spoed is een ander verhaal
+
+Bij een acute lekkage is er geen tijd voor drie offertes. Dan telt of het bedrijf snel komt, een noodafdichting maakt en het definitieve herstel daarna apart offreert. Een bedrijf als [dendekker-dakbedekking.nl](https://www.dendekker-dakbedekking.nl/daklekkage/ "dofollow") werkt met een spoedservice die dag en nacht bereikbaar is. Het is verstandig om het nummer van een dakdekker al te hebben voordat het nodig is.
+"""),
     ('klusjesman-of-vakspecialist', '2026-12-26', 'Sat, 26 Dec 2026 09:00:00 +0100',
      'Klusjesman of vakspecialist: wie past bij welke klus',
      'Voor welke klus volstaat een klusjesman en wanneer is een elektricien, loodgieter of timmerman nodig? Met voorbeelden en vragen vooraf.',
